@@ -194,7 +194,7 @@ python model_training.py
 ### Step 7: Predict movie ratings
 
 ```bash
-python predict.py
+python show_predictions.py
 ```
 
 **Note:** The trained model is saved in `saved_model/movie_rating_model.pkl`. The prediction script requires the saved model and compatible Scikit-learn dependencies. Google Colab was used for model training and prediction testing during development.
